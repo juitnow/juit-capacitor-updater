@@ -1,6 +1,6 @@
 {
   "name": "@juit/capacitor-updater",
-  "version": "0.1.84",
+  "version": "0.1.85",
   "description": "Capacitor utility to update an app from a ZIP file",
   "type": "module",
   "main": "dist/index.js",
@@ -25,11 +25,11 @@
     "jszip": "^3.10.2"
   },
   "peerDependencies": {
-    "@capacitor/core": "^9.1.1",
+    "@capacitor/core": "^9.2.0",
     "@capacitor/filesystem": "^9.0.0"
   },
   "devDependencies": {
-    "@plugjs/build": "^0.7.20"
+    "@plugjs/build": "^0.7.21"
   },
   "files": [
     "*.md",
